@@ -1,0 +1,60 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "341a66fe9750f5ee9b01",
+  "position": {
+    "x": 22,
+    "y": 120,
+    "width": 295,
+    "height": 111,
+    "z": 4,
+    "tabOrder": 4
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Apuração"
+                    }
+                  },
+                  "Property": "Votos válidos"
+                }
+              },
+              "queryRef": "Apuração.Votos válidos",
+              "nativeQueryRef": "Votos válidos"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Votos válidos'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

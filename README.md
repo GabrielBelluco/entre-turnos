@@ -2,9 +2,7 @@
 
 **Um atlas sobre como o Brasil votou e como seus territórios mudaram.** Explore as eleições de 2018, 2022 e 2026 para presidente e governador. Compare a margem entre os turnos, filtre UFs por indicadores e consulte a trajetória de cada estado ao longo dos governos.
 
-**[Baixar o projeto completo](https://github.com/GabrielBelluco/entre-turnos/raw/refs/heads/main/Entre-Turnos.zip)** · código, dados tratados e Power BI.
-
-A publicação no Pages está configurada. A primeira execução ficou bloqueada por uma pendência de cobrança informada pelo GitHub. [Ver execução](https://github.com/GabrielBelluco/entre-turnos/actions/runs/44358841397).
+[Abrir o atlas](https://gabrielbelluco.github.io/entre-turnos/)
 
 ## Três recortes para explorar
 

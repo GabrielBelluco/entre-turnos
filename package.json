@@ -1,0 +1,35 @@
+{
+  "name": "entre-turnos",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "build:offline": "node data/offline.mjs",
+    "test": "node --test",
+    "data:download": "node data/download.mjs",
+    "data:build": "node data/build.mjs",
+    "data:check": "node data/check.mjs",
+    "bi:build": "node bi/build.mjs"
+  },
+  "dependencies": {
+    "echarts": "^6.0.0",
+    "lucide-react": "^0.577.0",
+    "maplibre-gl": "^5.14.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@duckdb/node-api": "1.4.5-r.1",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "csv-parse": "^6.1.0",
+    "mapshaper": "^0.7.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.0",
+    "xlsx": "^0.18.5",
+    "yauzl": "^3.2.0"
+  }
+}

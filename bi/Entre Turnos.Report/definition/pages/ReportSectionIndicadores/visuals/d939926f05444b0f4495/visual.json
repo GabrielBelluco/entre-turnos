@@ -1,0 +1,96 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "d939926f05444b0f4495",
+  "position": {
+    "x": 22,
+    "y": 120,
+    "width": 1225,
+    "height": 324,
+    "z": 2,
+    "tabOrder": 2
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Indicadores UF"
+                    }
+                  },
+                  "Property": "Ano"
+                }
+              },
+              "queryRef": "Indicadores UF.Ano",
+              "nativeQueryRef": "Ano"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Indicadores UF"
+                    }
+                  },
+                  "Property": "Valor do indicador"
+                }
+              },
+              "queryRef": "Indicadores UF.Valor do indicador",
+              "nativeQueryRef": "Valor do indicador"
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "UF"
+                    }
+                  },
+                  "Property": "Sigla"
+                }
+              },
+              "queryRef": "UF.Sigla",
+              "nativeQueryRef": "Sigla"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Série anual por UF'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

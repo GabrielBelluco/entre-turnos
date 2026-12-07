@@ -1,0 +1,113 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "8cc99d736ffa5304e6de",
+  "position": {
+    "x": 22,
+    "y": 249,
+    "width": 1225,
+    "height": 442,
+    "z": 7,
+    "tabOrder": 7
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Candidato"
+                    }
+                  },
+                  "Property": "Nome"
+                }
+              },
+              "queryRef": "Candidato.Nome",
+              "nativeQueryRef": "Nome"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Votos"
+                    }
+                  },
+                  "Property": "Votos do candidato"
+                }
+              },
+              "queryRef": "Votos.Votos do candidato",
+              "nativeQueryRef": "Votos do candidato"
+            }
+          ]
+        },
+        "Tooltips": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Votos"
+                    }
+                  },
+                  "Property": "Percentual do candidato"
+                }
+              },
+              "queryRef": "Votos.Percentual do candidato",
+              "nativeQueryRef": "Percentual do candidato"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Votos"
+                  }
+                },
+                "Property": "Votos do candidato"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Votação por candidato'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

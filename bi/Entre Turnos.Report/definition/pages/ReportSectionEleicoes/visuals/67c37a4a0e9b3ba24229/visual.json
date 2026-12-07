@@ -1,0 +1,60 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "67c37a4a0e9b3ba24229",
+  "position": {
+    "x": 650,
+    "y": 120,
+    "width": 295,
+    "height": 111,
+    "z": 6,
+    "tabOrder": 6
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Apuração"
+                    }
+                  },
+                  "Property": "Eleitores aptos"
+                }
+              },
+              "queryRef": "Apuração.Eleitores aptos",
+              "nativeQueryRef": "Eleitores aptos"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Eleitores aptos'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

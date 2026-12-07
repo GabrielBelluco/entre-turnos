@@ -1,0 +1,60 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "c2f817b7c4677f4f428d",
+  "position": {
+    "x": 335,
+    "y": 120,
+    "width": 295,
+    "height": 111,
+    "z": 5,
+    "tabOrder": 5
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Apuração"
+                    }
+                  },
+                  "Property": "Comparecimento"
+                }
+              },
+              "queryRef": "Apuração.Comparecimento",
+              "nativeQueryRef": "Comparecimento"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Comparecimento'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

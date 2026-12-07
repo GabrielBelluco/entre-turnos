@@ -1,0 +1,192 @@
+@BR|https://www.gov.br/casacivil/pt-br/acesso-a-informacao/receitas-e-despesas/acervos-de-mandatos-presidenciais-encerrados
+2011-01-01|Dilma Rousseff
+2015-01-01|Dilma Rousseff
+2016-05-12|Michel Temer|Interino|https://www.biblioteca.presidencia.gov.br/presidencia/biblioteca_presidencia
+2016-08-31|Michel Temer
+2019-01-01|Jair Bolsonaro
+2023-01-01|Luiz Inácio Lula da Silva||https://www12.senado.leg.br/noticias/materias/2023/01/01/congresso-empossa-lula-e-alckmin-na-presidencia-da-republica
+@AC|wiki:do_Acre
+2011-01-01|Tião Viana
+2015-01-01|Tião Viana
+2019-01-01|Gladson Cameli
+2023-01-01|Gladson Cameli
+2026-04-02|Mailza Assis
+@AL|wiki:de_Alagoas
+2011-01-01|Teotônio Vilela Filho
+2015-01-01|Renan Filho
+2019-01-01|Renan Filho
+2022-04-02|Klever Loureiro|Interino
+2022-05-15|Paulo Dantas
+2023-01-01|Paulo Dantas
+@AM|wiki:do_Amazonas
+2011-01-01|Omar Aziz
+2014-04-04|José Melo
+2015-01-01|José Melo
+2017-05-09|David Almeida|Interino
+2017-10-04|Amazonino Mendes|Eleição suplementar
+2019-01-01|Wilson Lima
+2023-01-01|Wilson Lima
+2026-04-04|Roberto Cidade
+@AP|wiki:do_Amapá
+2011-01-01|Camilo Capiberibe
+2015-01-01|Waldez Góes
+2019-01-01|Waldez Góes
+2023-01-01|Clécio Luís
+@BA|wiki:da_Bahia
+2011-01-01|Jaques Wagner
+2015-01-01|Rui Costa
+2019-01-01|Rui Costa
+2023-01-01|Jerônimo Rodrigues
+@CE|wiki:do_Ceará
+2011-01-01|Cid Gomes
+2015-01-01|Camilo Santana
+2019-01-01|Camilo Santana
+2022-04-02|Izolda Cela
+2023-01-01|Elmano de Freitas
+@DF|wiki:do_Distrito_Federal_(Brasil)
+2011-01-01|Agnelo Queiroz
+2015-01-01|Rodrigo Rollemberg
+2019-01-01|Ibaneis Rocha
+2023-01-01|Ibaneis Rocha
+2023-01-09|Celina Leão|Interina
+2023-03-15|Ibaneis Rocha|Retorno ao cargo
+2026-03-30|Celina Leão
+@ES|wiki:do_Espírito_Santo
+2011-01-01|Renato Casagrande
+2015-01-01|Paulo Hartung
+2019-01-01|Renato Casagrande||https://dio.es.gov.br/Noticia/renato-casagrande-e-empossado-como-governador-do-espirito-santo
+2023-01-01|Renato Casagrande
+2026-04-02|Ricardo Ferraço|Sucessão após renúncia|https://pm.es.gov.br/Noticia/policia-militar-participa-de-sessao-solene-de-posse-do-novo-governador
+@GO|wiki:de_Goiás
+2011-01-01|Marconi Perillo
+2015-01-01|Marconi Perillo
+2018-04-07|José Eliton
+2019-01-01|Ronaldo Caiado
+2023-01-01|Ronaldo Caiado
+2026-03-31|Daniel Vilela
+@MA|wiki:do_Maranhão
+2011-01-01|Roseana Sarney
+2014-12-10|Arnaldo Melo
+2015-01-01|Flávio Dino
+2019-01-01|Flávio Dino
+2022-04-02|Carlos Brandão
+2023-01-01|Carlos Brandão
+@MG|wiki:de_Minas_Gerais
+2011-01-01|Antônio Anastasia
+2014-04-04|Alberto Pinto Coelho
+2015-01-01|Fernando Pimentel
+2019-01-01|Romeu Zema
+2023-01-01|Romeu Zema
+2026-03-22|Mateus Simões
+@MS|wiki:de_Mato_Grosso_do_Sul
+2011-01-01|André Puccinelli||https://agenciadenoticias.ms.gov.br/wp-content/uploads/2026/01/LISTA-DE-AUTORIDADES_09-01-26.pdf
+2015-01-01|Reinaldo Azambuja||https://agenciadenoticias.ms.gov.br/wp-content/uploads/2026/01/LISTA-DE-AUTORIDADES_09-01-26.pdf
+2019-01-01|Reinaldo Azambuja||https://agenciadenoticias.ms.gov.br/wp-content/uploads/2026/01/LISTA-DE-AUTORIDADES_09-01-26.pdf
+2023-01-01|Eduardo Riedel||https://agenciadenoticias.ms.gov.br/wp-content/uploads/2026/01/LISTA-DE-AUTORIDADES_09-01-26.pdf
+@MT|wiki:de_Mato_Grosso
+2011-01-01|Silval Barbosa
+2015-01-01|Pedro Taques
+2019-01-01|Mauro Mendes
+2023-01-01|Mauro Mendes
+2026-03-31|Otaviano Pivetta
+@PA|wiki:do_Pará
+2011-01-01|Simão Jatene
+2015-01-01|Simão Jatene
+2019-01-01|Helder Barbalho
+2023-01-01|Helder Barbalho
+2026-04-02|Hana Ghassan
+@PB|wiki:da_Paraíba
+2011-01-01|Ricardo Coutinho
+2015-01-01|Ricardo Coutinho
+2019-01-01|João Azevêdo
+2023-01-01|João Azevêdo
+2026-04-02|Lucas Ribeiro
+@PE|wiki:de_Pernambuco
+2011-01-01|Eduardo Campos
+2014-04-04|João Lyra Neto
+2015-01-01|Paulo Câmara
+2019-01-01|Paulo Câmara
+2023-01-01|Raquel Lyra
+@PI|wiki:do_Piauí
+2011-01-01|Wilson Martins
+2014-04-04|Zé Filho
+2015-01-01|Wellington Dias
+2019-01-01|Wellington Dias
+2022-03-31|Regina Sousa
+2023-01-01|Rafael Fonteles
+@PR|wiki:do_Paraná
+2011-01-01|Beto Richa
+2015-01-01|Beto Richa
+2018-04-06|Cida Borghetti
+2019-01-01|Ratinho Júnior
+2023-01-01|Ratinho Júnior
+@RJ|wiki:do_Rio_de_Janeiro
+2011-01-01|Sérgio Cabral Filho
+2014-04-04|Luiz Fernando Pezão
+2015-01-01|Luiz Fernando Pezão
+2019-01-01|Wilson Witzel
+2020-08-28|Cláudio Castro|Interino até a posse em maio de 2021|https://www.alerj.rj.gov.br/Visualizar/Noticia/50489
+2021-05-01|Cláudio Castro||https://www.alerj.rj.gov.br/Visualizar/Noticia/50489
+2023-01-01|Cláudio Castro
+2026-03-23|Ricardo Couto|Interino
+@RN|wiki:do_Rio_Grande_do_Norte
+2011-01-01|Rosalba Ciarlini
+2015-01-01|Robinson Faria
+2019-01-01|Fátima Bezerra
+2023-01-01|Fátima Bezerra
+@RO|wiki:de_Rondônia
+2011-01-01|Confúcio Moura
+2015-01-01|Confúcio Moura
+2018-04-06|Daniel Pereira
+2019-01-01|Marcos Rocha||https://transparencia.ro.gov.br/pessoal/governadores
+2023-01-01|Marcos Rocha||https://transparencia.ro.gov.br/pessoal/governadores
+@RR|wiki:de_Roraima
+2011-01-01|José Anchieta Júnior
+2014-04-04|Chico Rodrigues
+2015-01-01|Suely Campos
+2018-12-10|Antonio Denarium|Interventor federal|https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/d9602.htm
+2019-01-01|Antonio Denarium
+2023-01-01|Antonio Denarium
+2026-03-27|Edilson Damião
+2026-04-30|Soldado Sampaio
+@RS|wiki:do_Rio_Grande_do_Sul
+2011-01-01|Tarso Genro
+2015-01-01|José Ivo Sartori
+2019-01-01|Eduardo Leite
+2022-03-31|Ranolfo Vieira Júnior
+2023-01-01|Eduardo Leite
+@SC|wiki:de_Santa_Catarina
+2011-01-01|Raimundo Colombo
+2015-01-01|Raimundo Colombo
+2018-04-05|Eduardo Moreira
+2019-01-01|Carlos Moisés
+2020-10-26|Daniela Reinehr|Interina|https://memoriapolitica.alesc.sc.gov.br/biografia/1386-Daniela_Reinehr
+2020-11-27|Carlos Moisés|Retorno ao cargo|https://memoriapolitica.alesc.sc.gov.br/biografia/1386-Daniela_Reinehr
+2021-03-30|Daniela Reinehr|Interina|https://memoriapolitica.alesc.sc.gov.br/biografia/1386-Daniela_Reinehr
+2021-05-07|Carlos Moisés|Retorno ao cargo|https://memoriapolitica.alesc.sc.gov.br/biografia/1386-Daniela_Reinehr
+2023-01-01|Jorginho Mello
+@SE|wiki:de_Sergipe
+2013-12-02|Jackson Barreto
+2015-01-01|Jackson Barreto
+2018-04-06|Belivaldo Chagas
+2019-01-01|Belivaldo Chagas
+2023-01-01|Fábio Mitidieri
+@SP|wiki:de_São_Paulo
+2011-01-01|Geraldo Alckmin||https://www.bibliotecajuridica.sp.gov.br/discursos-de-posse-dos-governadores/
+2015-01-01|Geraldo Alckmin||https://www.bibliotecajuridica.sp.gov.br/discursos-de-posse-dos-governadores/
+2018-04-06|Márcio França||https://www.bibliotecajuridica.sp.gov.br/discurso-de-posse-do-governador-marcio-franca-na-alesp/
+2019-01-01|João Doria||https://www.bibliotecajuridica.sp.gov.br/discursos-de-posse-dos-governadores/
+2022-04-01|Rodrigo Garcia
+2023-01-01|Tarcísio de Freitas||https://www.bibliotecajuridica.sp.gov.br/discursos-de-posse-dos-governadores/
+@TO|wiki:do_Tocantins
+2011-01-01|Siqueira Campos
+2014-04-04|Sandoval Cardoso
+2015-01-01|Marcelo Miranda
+2018-03-27|Mauro Carlesse|Interino
+2018-04-06|Marcelo Miranda|Retorno ao cargo
+2018-04-19|Mauro Carlesse
+2019-01-01|Mauro Carlesse
+2022-03-11|Wanderlei Barbosa
+2023-01-01|Wanderlei Barbosa
+2025-09-03|Laurez Moreira|Interino durante o afastamento cautelar|https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2025/03092025-Corte-Especial-confirma-afastamento-do-governador-de-Tocantins-por-180-dias.aspx
+2025-12-05|Wanderlei Barbosa|Retorno ao cargo|https://www.buritidotocantins.to.gov.br/documentos/anexo_licitacao/aviso-jornal191104.pdf

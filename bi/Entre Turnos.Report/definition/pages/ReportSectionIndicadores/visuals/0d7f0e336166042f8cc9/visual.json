@@ -1,0 +1,116 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "0d7f0e336166042f8cc9",
+  "position": {
+    "x": 22,
+    "y": 464,
+    "width": 1225,
+    "height": 226,
+    "z": 3,
+    "tabOrder": 3
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "UF"
+                    }
+                  },
+                  "Property": "Sigla"
+                }
+              },
+              "queryRef": "UF.Sigla",
+              "nativeQueryRef": "Sigla"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Mandatos"
+                    }
+                  },
+                  "Property": "Nome"
+                }
+              },
+              "queryRef": "Mandatos.Nome",
+              "nativeQueryRef": "Nome"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Mandatos"
+                    }
+                  },
+                  "Property": "Posse"
+                }
+              },
+              "queryRef": "Mandatos.Posse",
+              "nativeQueryRef": "Posse"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Mandatos"
+                    }
+                  },
+                  "Property": "Fim"
+                }
+              },
+              "queryRef": "Mandatos.Fim",
+              "nativeQueryRef": "Fim"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Mandatos"
+                    }
+                  },
+                  "Property": "Observação"
+                }
+              },
+              "queryRef": "Mandatos.Observação",
+              "nativeQueryRef": "Observação"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Cronologia de governadores'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
